@@ -1,3 +1,50 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Hugging Face Transformers: Python Library for Text, Vision and Audio AI
+
+**Transformers by Hugging Face gives you thousands of pretrained models for text, images and speech in PyTorch, TensorFlow and JAX. This is a copy of the project from October 2022.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [huggingface/transformers](https://github.com/huggingface/transformers)
+
+Transformers is the library behind many local AI apps. A few lines of Python download a pretrained model and use it for text generation, translation, image recognition, speech recognition and much more, and the same library can fine-tune the model on your own data.
+
+This copy is an old snapshot, so install the current version with pip from the original project. The posts below show finished SECourses apps for captioning and transcription.
+
+## 📖 Guides on furkangozukara.com
+
+- [Image Captioning for LoRA Training: Qwen3-VL vs JoyCaption](https://furkangozukara.com/guides/image-captioning-for-lora-training/): When a trigger word beat captions in our trainings, a CPU-tested free batch captioner, Qwen3-VL vs JoyCaption captions side by side, and Ideogram 4 JSON.
+- [Captioning, Dataset and Image Processing Tools](https://furkangozukara.com/topics/dataset-tools/): Prepare training data and process images: JoyCaption and Qwen VL captioners, caption editor, batch cropping and resizing, similarity sorting, duplicate finder and class image datasets.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Hugging Face Upload & Download Notebook: Private Repos & Multi Commit](https://www.patreon.com/posts/104672510)**: Hugging Face notebook that uploads and downloads models and files fast, with private repositories and multi commit support; V23 handles more token cases. ([guide](https://furkangozukara.com/apps/hugging-face-upload-download-notebook-private-repos-multi-commit/))
+- **[Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning](https://www.patreon.com/posts/162527725)**: Ultimate Image Captioner Pro writes JSON and text captions with Qwen3 VL 8B Instruct and Joy Caption models for Ideogram 4 JSON prompting and training. ([guide](https://furkangozukara.com/apps/ultimate-image-captioner-pro-qwen3-vl-joycaption-json-captioning/))
+- **[Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click](https://www.patreon.com/posts/145395299)**: Whisper-WebUI Premium turns video or audio into subtitles in 100 languages; its INT8 engine transcribed a 1 hour 29 minute lecture in 32 seconds. ([guide](https://furkangozukara.com/apps/whisper-webui-premium-fast-speech-to-text-transcription-app-1-click/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <!---
 Copyright 2020 The HuggingFace Team. All rights reserved.
 
